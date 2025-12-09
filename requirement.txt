@@ -1,0 +1,14 @@
+dash
+dash-bootstrap-components
+pandas
+numpy
+plotly
+geopandas
+contextily
+matplotlib
+shapely
+rtree
+pyproj
+folium
+pillow
+
